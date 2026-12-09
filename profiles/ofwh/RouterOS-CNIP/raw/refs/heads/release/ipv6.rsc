@@ -1,4 +1,4 @@
-# Update at 2026-12-07 19:58:58
+# Update at 2026-12-08 18:52:38
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=CN]
 /ipv6 firewall address-list
 add address=2001:250::/30 list=CN
@@ -184,7 +184,6 @@ add address=2401:d920::/48 list=CN
 add address=2401:de00::/32 list=CN
 add address=2401:ec00::/32 list=CN
 add address=2401:f860:88::/48 list=CN
-add address=2401:f860:90::/48 list=CN
 add address=2401:f860:92::/48 list=CN
 add address=2401:f860:94::/48 list=CN
 add address=2401:f860:97::/48 list=CN
@@ -456,6 +455,7 @@ add address=2404:2280:318::/46 list=CN
 add address=2404:2280:31c::/48 list=CN
 add address=2404:2280:321::/48 list=CN
 add address=2404:3700::/48 list=CN
+add address=2404:4540::/48 list=CN
 add address=2404:4dc0::/32 list=CN
 add address=2404:6380::/48 list=CN
 add address=2404:6380:1000::/48 list=CN
@@ -585,8 +585,7 @@ add address=2406:840:5800::/47 list=CN
 add address=2406:840:5860::/47 list=CN
 add address=2406:840:5880::/47 list=CN
 add address=2406:840:5c00::/47 list=CN
-add address=2406:840:9110::/47 list=CN
-add address=2406:840:9112::/48 list=CN
+add address=2406:840:9110::/44 list=CN
 add address=2406:840:9178::/48 list=CN
 add address=2406:840:9200::/40 list=CN
 add address=2406:840:9680::/44 list=CN
@@ -597,6 +596,7 @@ add address=2406:840:9964::/48 list=CN
 add address=2406:840:9966::/47 list=CN
 add address=2406:840:996c::/48 list=CN
 add address=2406:840:9970::/44 list=CN
+add address=2406:840:9ab0::/44 list=CN
 add address=2406:840:e080::/44 list=CN
 add address=2406:840:e0cf::/48 list=CN
 add address=2406:840:e10f::/48 list=CN
@@ -1444,7 +1444,15 @@ add address=240a:a838::/29 list=CN
 add address=240a:a840::/26 list=CN
 add address=240a:a880::/25 list=CN
 add address=240a:a900::/24 list=CN
-add address=240a:aa00::/23 list=CN
+add address=240a:aa00::/24 list=CN
+add address=240a:ab00::/29 list=CN
+add address=240a:ab08::/30 list=CN
+add address=240a:ab0c::/31 list=CN
+add address=240a:ab0e::/32 list=CN
+add address=240a:ab10::/28 list=CN
+add address=240a:ab20::/27 list=CN
+add address=240a:ab40::/26 list=CN
+add address=240a:ab80::/25 list=CN
 add address=240a:ac00::/22 list=CN
 add address=240a:c000::/20 list=CN
 add address=240b:e001::/32 list=CN
@@ -1630,7 +1638,6 @@ add address=2a0f:1cc5:f00::/45 list=CN
 add address=2a0f:1cc5:f08::/47 list=CN
 add address=2a0f:1cc5:f10::/48 list=CN
 add address=2a0f:1cc5:f12::/47 list=CN
-add address=2a0f:1cc5:f14::/48 list=CN
 add address=2a0f:1cc5:fff::/48 list=CN
 add address=2a0f:1cc5:1600::/44 list=CN
 add address=2a0f:1cc5:1c01::/48 list=CN
@@ -1642,7 +1649,6 @@ add address=2a0f:1cc5:2600::/40 list=CN
 add address=2a0f:1cc5:3203::/48 list=CN
 add address=2a0f:1cc5:3210::/44 list=CN
 add address=2a0f:1cc5:3222::/48 list=CN
-add address=2a0f:1cc5:3500::/47 list=CN
 add address=2a0f:1cc5:3502::/48 list=CN
 add address=2a0f:1cc5:3700::/43 list=CN
 add address=2a0f:1cc5:3720::/48 list=CN
@@ -1653,6 +1659,7 @@ add address=2a0f:1cc5:4560::/44 list=CN
 add address=2a0f:1cc5:45ff::/48 list=CN
 add address=2a0f:1cc5:4600::/39 list=CN
 add address=2a0f:1cc5:49f0::/48 list=CN
+add address=2a0f:1cc5:57e0::/44 list=CN
 add address=2a0f:1cc5:57fa::/47 list=CN
 add address=2a0f:1cc5:57fc::/47 list=CN
 add address=2a0f:1cc5:57ff::/48 list=CN
