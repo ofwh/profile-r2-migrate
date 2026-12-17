@@ -1,4 +1,4 @@
-# Update at 2026-12-16 17:26:35
+# Update at 2026-12-17 13:34:32
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=CN]
 /ipv6 firewall address-list
 add address=2001:250::/30 list=CN
