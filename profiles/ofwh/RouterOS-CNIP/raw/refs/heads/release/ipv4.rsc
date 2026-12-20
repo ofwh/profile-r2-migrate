@@ -1,4 +1,4 @@
-# Update at 2026-12-19 12:36:28
+# Update at 2026-12-20 12:42:40
 /ip firewall address-list remove [/ip firewall address-list find list=CN]
 /ip firewall address-list
 add address=1.1.8.0/24 list=CN
