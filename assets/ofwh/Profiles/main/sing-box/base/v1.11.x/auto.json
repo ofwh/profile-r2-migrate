@@ -350,7 +350,7 @@
         "format": "source",
         "tag": "personal-ad-block",
         "type": "remote",
-        "url": "https://raw.bofoi.com/assets/ofwh/Profiles/refs/heads/main/sing-box/Rules/ADBlock.json"
+        "url": "https://raw.githubusercontent.com/ofwh/Profiles/refs/heads/main/sing-box/Rules/ADBlock.json"
       },
       {
         "download_detour": "手动选择",
@@ -364,7 +364,7 @@
         "format": "source",
         "tag": "personal-proxy",
         "type": "remote",
-        "url": "https://raw.bofoi.com/assets/ofwh/Profiles/refs/heads/main/sing-box/Rules/Proxy.json"
+        "url": "https://raw.githubusercontent.com/ofwh/Profiles/refs/heads/main/sing-box/Rules/Proxy.json"
       },
       {
         "download_detour": "手动选择",
