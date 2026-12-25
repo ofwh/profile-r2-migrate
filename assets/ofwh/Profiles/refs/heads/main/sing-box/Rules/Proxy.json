@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "raw.githubusercontent.com",
+        "login.live.com",
+        "kr.bofoi.com",
+        "aliyun.com",
+        "alibabacloud.com",
+        "plex.tv"
+      ],
+      "domain_keyword":[
+        "v2ex"
+      ]
+    }
+  ]
+}
