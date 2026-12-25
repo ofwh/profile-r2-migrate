@@ -14,11 +14,11 @@
 
 [Script]
 # 黑料网 //18hlw.com, 8olbt.imsatcmn.cc
-http-response ^https:\/\/(?:18hlw\.com|8olbt\.imsatcmn\.cc)\/ script-path=https://cdn.podkit.cn/assets/ifflagged/Romeo/raw/main/Modules/JavaScript/rucu6/webpage/rucu6.pages.dev_myblockads.js, requires-body=true, timeout=10, tag=去广告
+http-response ^https:\/\/(?:18hlw\.com|8olbt\.imsatcmn\.cc)\/ script-path=https://github.com/ifflagged/Romeo/raw/main/Modules/JavaScript/rucu6/webpage/rucu6.pages.dev_myblockads.js, requires-body=true, timeout=10, tag=去广告
 # MissAV //missav.ai, missav.fans, missav.ws
-http-response ^https:\/\/missav\.(?:ai|fans|ws)\/(?!favicon)(?!(build|fonts|img|js|api|cdn-cgi)\/). script-path=https://cdn.podkit.cn/assets/ifflagged/Romeo/raw/main/Modules/JavaScript/rucu6/webpage/rucu6.pages.dev_missav.js, requires-body=true, timeout=10, tag=去广告
+http-response ^https:\/\/missav\.(?:ai|fans|ws)\/(?!favicon)(?!(build|fonts|img|js|api|cdn-cgi)\/). script-path=https://github.com/ifflagged/Romeo/raw/main/Modules/JavaScript/rucu6/webpage/rucu6.pages.dev_missav.js, requires-body=true, timeout=10, tag=去广告
 # PornHub //*.pornhub.com
-http-response ^https:\/\/cn\.pornhub\.com\/ script-path=https://cdn.podkit.cn/assets/ifflagged/Romeo/raw/main/Modules/JavaScript/rucu6/webpage/rucu6.pages.dev_pornhub.js, requires-body=true, timeout=10, tag=去广告
+http-response ^https:\/\/cn\.pornhub\.com\/ script-path=https://github.com/ifflagged/Romeo/raw/main/Modules/JavaScript/rucu6/webpage/rucu6.pages.dev_pornhub.js, requires-body=true, timeout=10, tag=去广告
 
 [MITM]
 hostname = kelee.one,*.kelee.one,18hlw.com,*.imsatcmn.cc,missav.ai,missav.fans,missav.ws,*.popcap.com
