@@ -1,4 +1,4 @@
-# Update at 2026-12-29 15:16:15
+# Update at 2026-12-30 14:35:04
 /ip firewall address-list remove [/ip firewall address-list find list=CN]
 /ip firewall address-list
 add address=1.1.8.0/24 list=CN
@@ -32,7 +32,6 @@ add address=5.10.138.0/23 list=CN
 add address=5.10.140.0/24 list=CN
 add address=5.10.143.0/24 list=CN
 add address=8.25.82.0/24 list=CN
-add address=8.38.121.0/24 list=CN
 add address=8.45.52.0/24 list=CN
 add address=8.45.176.0/24 list=CN
 add address=8.48.85.0/24 list=CN
@@ -269,7 +268,7 @@ add address=43.109.178.0/23 list=CN
 add address=43.109.184.0/23 list=CN
 add address=43.109.186.0/24 list=CN
 add address=43.109.188.0/24 list=CN
-add address=43.109.190.0/24 list=CN
+add address=43.109.190.0/23 list=CN
 add address=43.109.192.0/21 list=CN
 add address=43.109.200.0/23 list=CN
 add address=43.109.202.0/24 list=CN
@@ -462,6 +461,7 @@ add address=43.255.192.0/22 list=CN
 add address=43.255.200.0/22 list=CN
 add address=43.255.224.0/21 list=CN
 add address=44.30.120.0/24 list=CN
+add address=44.30.131.0/24 list=CN
 add address=44.30.149.0/24 list=CN
 add address=44.30.152.0/24 list=CN
 add address=44.30.164.0/24 list=CN
@@ -585,7 +585,6 @@ add address=47.246.50.0/24 list=CN
 add address=47.246.57.0/24 list=CN
 add address=47.246.58.0/24 list=CN
 add address=47.246.60.0/22 list=CN
-add address=47.246.64.0/24 list=CN
 add address=49.4.0.0/18 list=CN
 add address=49.4.64.0/19 list=CN
 add address=49.4.96.0/20 list=CN
@@ -810,7 +809,6 @@ add address=77.216.50.0/23 list=CN
 add address=78.105.182.0/23 list=CN
 add address=79.175.67.0/24 list=CN
 add address=79.180.180.0/24 list=CN
-add address=79.182.118.0/24 list=CN
 add address=81.68.0.0/14 list=CN
 add address=81.173.18.0/23 list=CN
 add address=81.173.20.0/22 list=CN
@@ -3109,7 +3107,6 @@ add address=168.160.152.0/24 list=CN
 add address=168.160.158.0/23 list=CN
 add address=168.160.160.0/21 list=CN
 add address=168.160.168.0/24 list=CN
-add address=169.40.59.0/24 list=CN
 add address=171.8.0.0/13 list=CN
 add address=171.22.78.0/24 list=CN
 add address=171.34.0.0/15 list=CN
