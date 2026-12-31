@@ -1,4 +1,4 @@
-# Update at 2026-12-30 14:35:04
+# Update at 2026-12-31 14:46:00
 /ip firewall address-list remove [/ip firewall address-list find list=CN]
 /ip firewall address-list
 add address=1.1.8.0/24 list=CN
@@ -27,7 +27,6 @@ add address=1.192.0.0/13 list=CN
 add address=1.202.0.0/15 list=CN
 add address=1.204.0.0/14 list=CN
 add address=2.58.86.0/24 list=CN
-add address=2.59.182.0/24 list=CN
 add address=5.10.138.0/23 list=CN
 add address=5.10.140.0/24 list=CN
 add address=5.10.143.0/24 list=CN
@@ -3149,7 +3148,6 @@ add address=175.186.0.0/15 list=CN
 add address=175.188.188.0/22 list=CN
 add address=175.190.24.0/21 list=CN
 add address=175.190.126.0/23 list=CN
-add address=176.126.105.0/24 list=CN
 add address=177.177.88.0/24 list=CN
 add address=178.214.210.0/24 list=CN
 add address=178.219.5.0/24 list=CN
@@ -3804,10 +3802,7 @@ add address=211.90.128.0/18 list=CN
 add address=211.90.192.0/20 list=CN
 add address=211.90.216.0/21 list=CN
 add address=211.90.224.0/19 list=CN
-add address=211.91.0.0/18 list=CN
-add address=211.91.64.0/19 list=CN
-add address=211.91.96.0/20 list=CN
-add address=211.91.120.0/21 list=CN
+add address=211.91.0.0/17 list=CN
 add address=211.91.128.0/18 list=CN
 add address=211.91.216.0/21 list=CN
 add address=211.91.224.0/19 list=CN
